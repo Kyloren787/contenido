@@ -9,7 +9,7 @@
 
     {"fecha": "2026-12-13", "nombre": "Servicio dominical", "detalle": "11:00 AM · Templo", "hora": "11:00 AM", "duracion": 120, "predicador": "Pastor Edgaldo Fernández", "lugar": "Templo · 8159 State Rd 52, Hudson", "descripcion": "Servicio principal con alabanza, ofrenda y predicación. En vivo por la radio 94.3 FM."},
 
-    {"fecha": "2026-12-13", "nombre": "Fiesta de Navidad", "detalle": "2:00 PM", "hora": "2:00 PM", "descripcion": "¡Celebremos juntos la Navidad! Fiesta de Navidad de la iglesia Puerta del Cielo. Todos están invitados."},
+    {"fecha": "2026-12-13", "nombre": "Fiesta de Navidad", "detalle": "2:00 PM · Templo", "hora": "2:00 PM", "lugar": "Templo · 8159 State Rd 52, Hudson", "descripcion": "¡Celebremos juntos la Navidad! Fiesta de Navidad de la iglesia Puerta del Cielo. Todos están invitados."},
 
     {"fecha": "2026-12-15", "nombre": "Estudio bíblico", "detalle": "7:00 PM · Templo", "hora": "7:00 PM", "duracion": 90, "lugar": "Templo · 8159 State Rd 52, Hudson"},
 
