@@ -5,7 +5,14 @@
 Esta política aplica a la aplicación **Puerta del Cielo** (Radio Puerta 94.3 FM) para **iPhone y Android**, de **Centro Cristiano Puerta del Cielo, Inc.**, 8159 State Rd 52, Hudson, FL 34667.
 
 ## Lo que no recopilamos
-La aplicación **no recopila, guarda ni vende información personal**. No pide crear una cuenta, no muestra anuncios y no usa herramientas de rastreo ni de publicidad.
+La aplicación **no recopila, guarda ni vende información personal**. No pide crear una cuenta. La iglesia no recibe ningún dato tuyo.
+
+## Anuncios (solo en Android)
+La versión para **Android** muestra anuncios de **Google AdMob** para ayudar a sostener la aplicación. La versión para iPhone no tiene anuncios.
+- Google puede usar el **identificador de publicidad** del teléfono, tu dirección IP (ubicación aproximada) y datos técnicos del dispositivo para mostrar anuncios, medirlos y evitar fraudes, según la [política de privacidad de Google](https://policies.google.com/privacy) y [cómo usa Google los datos de las apps](https://policies.google.com/technologies/partner-sites).
+- Los anuncios están limitados a contenido apto para todo público.
+- Si vives donde la ley lo pide (por ejemplo, Europa o algunos estados de EE. UU.), la aplicación te pregunta antes de mostrar anuncios personalizados, y puedes cambiar tu decisión en **Más › Privacidad de anuncios**.
+- Puedes restablecer o eliminar tu identificador de publicidad en los ajustes de Android (Privacidad › Anuncios).
 
 ## Lo que se guarda solo en tu teléfono
 - Los sermones que marcas como **Guardados**.
@@ -34,7 +41,7 @@ Como cualquier conexión a internet, estos servicios pueden ver tu dirección IP
 **Donaciones:** los botones de Givelify y Cash App te llevan fuera de la aplicación. La aplicación no procesa pagos ni ve tus datos de pago.
 
 ## Niños
-La aplicación es para todo público y no recopila información de nadie, incluidos menores de 13 años.
+La aplicación es para todo público. No está dirigida a menores de 13 años y no recopila a sabiendas información de ellos.
 
 ## Cambios
 Si esta política cambia, publicaremos la nueva versión en esta misma página con la fecha de actualización.
@@ -51,7 +58,9 @@ ccpdcflorida@gmail.com · 352-345-6343
 
 This policy covers the **Puerta del Cielo** app (Radio Puerta 94.3 FM) for **iPhone and Android**, published for **Centro Cristiano Puerta del Cielo, Inc.**, 8159 State Rd 52, Hudson, FL 34667.
 
-**What we don't collect:** the app does **not collect, store, or sell personal information**. There are no accounts, no ads, and no tracking or advertising tools.
+**What we don't collect:** the app does **not collect, store, or sell personal information**, and there are no accounts. The church receives no data about you.
+
+**Ads (Android only):** the **Android** version shows ads from **Google AdMob** to help support the app; the iPhone version has no ads. Google may use your phone's **advertising ID**, IP address (approximate location) and basic device data to show and measure ads and prevent fraud, under [Google's Privacy Policy](https://policies.google.com/privacy). Ads are limited to content suitable for all audiences. Where the law requires it, the app asks for consent first, and you can change your choice in **Más › Privacidad de anuncios**. You can reset or delete your advertising ID in Android settings.
 
 **What stays on your phone:**
 - the sermons you save
@@ -73,6 +82,6 @@ None of it leaves your device, and it's removed when you uninstall the app.
 
 These services may see your IP address and basic technical data under their own privacy policies. The giving buttons (Givelify, Cash App) open outside the app, and the app never handles payment details.
 
-**Children:** the app is suitable for all ages and collects no information from anyone, including children under 13.
+**Children:** the app is for a general audience, is not directed at children under 13, and does not knowingly collect information from them.
 
 **Contact:** ccpdcflorida@gmail.com · 352-345-6343
