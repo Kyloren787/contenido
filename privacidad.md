@@ -1,151 +1,78 @@
-# Ficha de App Store — Puerta del Cielo Radio
+# Política de privacidad: Puerta del Cielo / Radio Puerta
 
-Todo listo para copiar y pegar en App Store Connect. Los límites de caracteres
-son los de Apple; el conteo actual va entre paréntesis.
+*Última actualización: 30 de noviembre de 2026*
 
----
+Esta política aplica a la aplicación **Puerta del Cielo** (Radio Puerta 94.3 FM) para **iPhone y Android**, de **Centro Cristiano Puerta del Cielo, Inc.**, 8159 State Rd 52, Hudson, FL 34667.
 
-## Nombre de la app (máx. 30)
+## Lo que no recopilamos
+La aplicación **no recopila, guarda ni vende información personal**. No pide crear una cuenta, no muestra anuncios y no usa herramientas de rastreo ni de publicidad.
 
-```
-Puerta del Cielo Radio
-```
-(22)
+## Lo que se guarda solo en tu teléfono
+- Los sermones que marcas como **Guardados**.
+- Si tienes activados los **Avisos de transmisión**.
+- Una copia del calendario y del contenido de la iglesia, para que la aplicación funcione sin conexión.
 
-## Subtítulo (máx. 30)
+Esta información no sale de tu teléfono. Se borra si desinstalas la aplicación.
 
-```
-Tu Sonido del Cielo · 94.3 FM
-```
-(29)
+## Notificaciones
+Los avisos ("Estamos en vivo" y "Nuevo sermón") se programan dentro del teléfono. No usamos un servidor de notificaciones y no guardamos ningún identificador de tu dispositivo. Puedes desactivarlos en la aplicación o en los ajustes del teléfono.
 
-## Palabras clave (máx. 100, separadas por comas, sin espacios después de la coma)
+## Peticiones de oración
+El formulario de oración abre **tu propia aplicación de correo** con el mensaje listo. Tú decides si lo envías. Si lo envías, llega al correo de la iglesia (ccpdcflorida@gmail.com) como cualquier otro correo, y el equipo pastoral lo usa solo para orar por ti y, si lo pides, responderte. Puedes enviarlo de forma anónima.
 
-```
-radio cristiana,predicacion,alabanza,iglesia,sermones,devocional,hudson,florida,94.3,emisora
-```
-(91)
+## Calendario
+"Recordarme" abre el calendario de tu teléfono con el evento listo. Tú lo confirmas. La aplicación no lee tu calendario.
 
-No repitas en las palabras clave lo que ya está en el nombre o el subtítulo —
-Apple ya las indexa desde ahí.
+## Servicios de terceros
+Para mostrar su contenido, la aplicación se conecta a:
+- **Zeno.fm**, que transmite la radio en vivo.
+- **YouTube (Google)**, para la lista de sermones y sus imágenes. Los videos se abren en YouTube.
+- **GitHub**, desde donde se descarga el calendario y el contenido de la iglesia.
 
-## Categoría
+Como cualquier conexión a internet, estos servicios pueden ver tu dirección IP y datos técnicos básicos, según sus propias políticas de privacidad. CarPlay, Siri y Android Auto, cuando se usan, funcionan según las políticas de Apple y Google.
 
-- Principal: **Referencia**
-- Secundaria: **Música**
+**Donaciones:** los botones de Givelify y Cash App te llevan fuera de la aplicación. La aplicación no procesa pagos ni ve tus datos de pago.
 
-Nota: Apple no tiene categoría "Religión" en iOS. Referencia es donde
-mayormente caen las apps de iglesias; Música ayuda a que aparezca en búsquedas
-de radio.
+## Niños
+La aplicación es para todo público y no recopila información de nadie, incluidos menores de 13 años.
 
-## Clasificación por edad
+## Cambios
+Si esta política cambia, publicaremos la nueva versión en esta misma página con la fecha de actualización.
 
-4+. Sin contenido restringido, sin publicidad, sin compras dentro de la app.
-
-## URL de la política de privacidad
-
-```
-https://github.com/puertadelcielo787-svg/contenido/blob/main/privacidad.md
-```
-
-## URL de soporte
-
-Si la iglesia tiene web, esa. Si no, sirve la misma dirección de arriba, o el
-Linktree:
-
-```
-https://linktr.ee/PuertadelCieloFL
-```
-
-## Copyright
-
-```
-© 2026 Centro Cristiano Puerta del Cielo, Inc.
-```
-
----
-
-## Descripción (máx. 4000)
-
-```
-Radio Puerta transmite 24 horas al día desde Hudson, Florida. Música cristiana,
-predicación y la palabra de Dios en tu idioma, dondequiera que estés.
-
-ESCUCHA EN VIVO
-Un toque y estás al aire. La transmisión sigue sonando con la pantalla apagada,
-mientras usas otras aplicaciones o conectado al carro por CarPlay.
-
-TEMPORIZADOR
-Si te gusta dormir con la radio puesta, escoge de 15 a 90 minutos. El volumen
-baja poco a poco y la aplicación se apaga sola.
-
-SERMONES
-Todas las predicaciones del canal de YouTube de la iglesia, ordenadas y listas
-para ver. Guarda las que quieras volver a escuchar.
-
-DEVOCIONAL
-Una palabra para hoy, con su versículo y una reflexión corta.
-
-NUESTRA IGLESIA
-Horarios de los servicios, dirección con indicaciones para llegar en un toque, y
-los teléfonos de la iglesia.
-
-PETICIÓN DE ORACIÓN
-Escríbenos y el equipo pastoral ora contigo. Puedes enviarla de forma anónima.
-
-AVISOS
-Activa las notificaciones y te avisamos cuando entramos en vivo con el servicio
-dominical o el estudio bíblico.
-
-Sin cuentas. Sin registro. Sin publicidad.
-
+## Contacto
 Centro Cristiano Puerta del Cielo, Inc.
-8159 State Road 52, Hudson, FL 34667
-Domingos 11:00 AM · Martes 7:00 PM
-```
-
-## Novedades de esta versión (primera versión)
-
-```
-Primera versión de la aplicación oficial de Radio Puerta 94.3 FM.
-```
-
-## Texto promocional (máx. 170, se puede cambiar sin enviar una versión nueva)
-
-```
-Transmitimos 24 horas desde Hudson, Florida. Música cristiana, predicación y la
-palabra de Dios contigo a donde vayas.
-```
-(133)
+ccpdcflorida@gmail.com · 352-345-6343
 
 ---
 
-## Capturas de pantalla
+# Privacy Policy: Puerta del Cielo / Radio Puerta
 
-Apple pide, como mínimo, iPhone 6.9" (1320×2868 o 1290×2796). Se pueden subir
-hasta 10; con 4 o 5 basta y sobra.
+*Last updated: November 30, 2026*
 
-Orden recomendado, porque las dos primeras son las únicas que la mayoría de la
-gente ve:
+This policy covers the **Puerta del Cielo** app (Radio Puerta 94.3 FM) for **iPhone and Android**, published for **Centro Cristiano Puerta del Cielo, Inc.**, 8159 State Rd 52, Hudson, FL 34667.
 
-1. **Radio reproduciendo** — el logo grande y el botón de play. Es la app.
-2. **Sermones** — la lista de predicaciones.
-3. **En vivo** — las 24 horas y los servicios en directo.
-4. **Iglesia** — la foto del templo y los horarios.
-5. **Temporizador** — abierto, con los minutos.
+**What we don't collect:** the app does **not collect, store, or sell personal information**. There are no accounts, no ads, and no tracking or advertising tools.
 
-Consejo: sube las capturas tal como salen del simulador, sin marcos ni textos
-encima. Se ven más honestas y Apple no las rechaza por eso.
+**What stays on your phone:**
+- the sermons you save
+- your alert setting
+- a cached copy of the church's calendar and content
 
----
+None of it leaves your device, and it's removed when you uninstall the app.
 
-## Antes de enviar, revisa
+**Notifications:** alerts are scheduled on your phone. We don't run a notification server or store any device identifier. You can turn them off in the app or in your phone's settings.
 
-- [x] La llave de YouTube está puesta y la lista de sermones carga videos reales
-- [x] El icono de 1024×1024 está en el proyecto
-- [x] Probado en un iPhone real: audio en background y pantalla bloqueada
-- [ ] `privacidad.md` está subido con el correo corregido (@gmail.com) y la URL abre
-- [ ] En App Store Connect, "Privacidad de la app": marcar **No se recopilan
-      datos** (es lo que corresponde — la app no recoge nada)
-- [ ] Idioma principal: Español (México) o Español (España); da igual cuál, pero
-      escoge uno y deja la ficha completa en ese
+**Prayer requests:** the prayer form opens **your own email app** with the message filled in, and you choose whether to send it. If you send it, the church receives it like any other email and uses it only to pray for you and, if you ask, reply. You can send it anonymously.
+
+**Calendar:** "Recordarme" opens your phone's calendar with the event filled in for you to confirm. The app doesn't read your calendar.
+
+**Third-party services:** the app connects to:
+- **Zeno.fm**, for the radio stream
+- **YouTube (Google)**, for the sermon list
+- **GitHub**, to download the church's content
+
+These services may see your IP address and basic technical data under their own privacy policies. The giving buttons (Givelify, Cash App) open outside the app, and the app never handles payment details.
+
+**Children:** the app is suitable for all ages and collects no information from anyone, including children under 13.
+
+**Contact:** ccpdcflorida@gmail.com · 352-345-6343
